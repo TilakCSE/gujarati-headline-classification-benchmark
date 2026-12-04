@@ -62,4 +62,8 @@ See [the code guide](final_2026_11_17/implementation/README_DEMO_CODE.md) and th
 
 ## Attribution
 
-Dataset: L3Cube-IndicNews, Mirashi et al.; [project and data-use terms](https://github.com/l3cube-pune/indic-nlp). Encoder checkpoints: [IndicBERT v2](https://huggingface.co/ai4bharat/IndicBERTv2-MLM-only) and [mBERT cased](https://huggingface.co/google-bert/bert-base-multilingual-cased). The paper cites the research and documentation behind each system. No third-party license is asserted for this repository's original code; upstream data and model terms remain with their respective owners.
+Dataset: L3Cube-IndicNews, Mirashi et al.; [project and data-use terms](https://github.com/l3cube-pune/indic-nlp). Encoder checkpoints: [IndicBERT v2](https://huggingface.co/ai4bharat/IndicBERTv2-MLM-only) and [mBERT cased](https://huggingface.co/google-bert/bert-base-multilingual-cased). The paper cites the research and documentation behind each system. Upstream data and model terms remain with their respective owners.
+
+## License
+
+The original software code in this repository is licensed under the [MIT License](LICENSE). The research paper and its text are © 2026 the authors and are provided for reading and citation; they are not covered by the software license. The dataset, pretrained models, and the included third-party fastText license retain their respective upstream terms.
